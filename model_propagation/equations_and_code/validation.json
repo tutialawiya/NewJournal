@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "original_model_and_results_unchanged": {
+    "propagation.py": "db186291f6d93d32241e95af62ba8fb4d0bbfbee05fde1f1871d45e695407293",
+    "run_study.py": "82a7ec16cf4f4c1aee351287d19957283d7884b496a6fc768aa4aed797617f8f",
+    "inputs/coldpool_197_5min.csv": "67d866b176715683840a781fabc9aed53fabf067b5d02bf24db10c2484e453ea",
+    "tables/real_conditional_fits.csv": "7864b10c2c91896964779bdfef26a73ad6b71e059c65d05cf2189300d6e2576f",
+    "tables/synthetic_recovery.csv": "3dbfd474681969387ce7cea4e5ecdc6c0075d69c082715d445d75f2e15c3173b"
+  },
+  "added_pages_per_language": 10,
+  "full_pdf_pages_per_language": 22,
+  "languages": [
+    "ID",
+    "EN"
+  ],
+  "code_excerpts": "extracted directly from source with original line numbers",
+  "code_functions": [
+    "front_points",
+    "arrival_times",
+    "invert: decode/residual/least_squares"
+  ],
+  "closed_form_circle_and_three_model_front_conditions_verified": true,
+  "input_coldpool_count": 197,
+  "pdf_checks": {
+    "ID": {
+      "pages": 22,
+      "original_pages_preserved": true,
+      "all_added_text_within_page": true,
+      "model_and_inverse_code_present": true
+    },
+    "EN": {
+      "pages": 22,
+      "original_pages_preserved": true,
+      "all_added_text_within_page": true,
+      "model_and_inverse_code_present": true
+    }
+  },
+  "existing_unit_tests_passed": 7
+}

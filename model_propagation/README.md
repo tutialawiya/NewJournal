@@ -6,6 +6,7 @@ Model dikembangkan bertahap sesuai tugas dosen: **lingkaran tanpa angin → ling
 
 ## Berkas utama
 
+- **[PDF Indonesia terbaru dengan persamaan dan kode asli](Propagation_Meeting_With_Equations_Code_ID.pdf)**, **[English PDF](Propagation_Meeting_With_Equations_Code_EN.pdf)** — masing-masing 22 halaman; persamaan ketiga model, waktu tiba, inversi, kode implementasi, dan contoh 25 menit pada halaman 3–12. [Panduan halaman dan validasi](equations_and_code).
 - [ZIP semua hasil dan kode](BAMNET_Model_Propagation_All_Results.zip).
 - [PDF meeting Indonesia](Propagation_Meeting_ID.pdf), [English PDF](Propagation_Meeting_EN.pdf), masing-masing 12 halaman.
 - [Excel seluruh hasil](Propagation_Results.xlsx).

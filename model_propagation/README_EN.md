@@ -4,6 +4,7 @@ This separate study uses **only the original 197 five-minute cold-pool candidate
 
 ## Deliverables
 
+- **[Latest English PDF with equations and actual code](Propagation_Meeting_With_Equations_Code_EN.pdf)**, **[Indonesian PDF](Propagation_Meeting_With_Equations_Code_ID.pdf)** — 22 pages each; pages 3–12 add all three model equations, arrival-time solver, inverse objective, source excerpts, and a worked 25-minute example. [Page guide and checks](equations_and_code).
 - [ZIP containing all results and code](BAMNET_Model_Propagation_All_Results.zip).
 - [English meeting PDF](Propagation_Meeting_EN.pdf), [Indonesian PDF](Propagation_Meeting_ID.pdf), 12 pages each.
 - [Results workbook](Propagation_Results.xlsx).
