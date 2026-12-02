@@ -1,5 +1,7 @@
 # Eight unmatched original 5-minute cold pools
 
+**Latest requested layout:** [21-page full English PDF](../Meeting_New_Monotonic_EN_Overlay_8Cases.pdf), with **one case per slide and two multi-axis overlay graphs**. [Paired images and interpretation](overlay_slides). The separated-variable plots below are preserved as the earlier version.
+
 [Full English meeting report](../Meeting_New_Monotonic_EN_8Events.pdf) — 29 pages. The existing report is preserved, with the following additions immediately after its overlap graph:
 
 - Page 5: the eight original 5-minute cold pools without a new 1-minute cold-pool match at the same station within ±20 minutes.

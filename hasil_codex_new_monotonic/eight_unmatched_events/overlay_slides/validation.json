@@ -1,0 +1,454 @@
+{
+  "status": "passed",
+  "case_slides": 8,
+  "graphs_per_case_slide": 2,
+  "graphs": 16,
+  "axes_per_graph": 6,
+  "pdf_pages": 21,
+  "display_minutes": [
+    -120,
+    120
+  ],
+  "same_scales_within_each_pair": true,
+  "detection_catalog_hashes_unchanged": {
+    "1": "e79cd997f7cb9b4e0b4e6de26d22501012c4edf035aac87de1431bcd23fe34e1",
+    "5": "d53533ccdf59f0fae3d4f618ad81cd34e38a4889f7eb9ead0ffb79bff53da747"
+  },
+  "plots": [
+    {
+      "resolution_minutes": 5,
+      "data_points": 49,
+      "y_limits": {
+        "temperature": [
+          19.1168,
+          29.793200000000002
+        ],
+        "dew": [
+          20.3904,
+          24.5196
+        ],
+        "rain": [
+          0.0,
+          100.8
+        ],
+        "wind": [
+          -1.871984,
+          12.478784
+        ]
+      },
+      "case_id": 1,
+      "display_minutes": [
+        -120,
+        120
+      ]
+    },
+    {
+      "resolution_minutes": 1,
+      "data_points": 241,
+      "y_limits": {
+        "temperature": [
+          19.1168,
+          29.793200000000002
+        ],
+        "dew": [
+          20.3904,
+          24.5196
+        ],
+        "rain": [
+          0.0,
+          100.8
+        ],
+        "wind": [
+          -1.871984,
+          12.478784
+        ]
+      },
+      "case_id": 1,
+      "display_minutes": [
+        -120,
+        120
+      ]
+    },
+    {
+      "resolution_minutes": 5,
+      "data_points": 49,
+      "y_limits": {
+        "temperature": [
+          21.0048,
+          36.4552
+        ],
+        "dew": [
+          21.410800000000002,
+          26.5692
+        ],
+        "rain": [
+          0.0,
+          76.60799999999999
+        ],
+        "wind": [
+          -0.8172559715013118,
+          8.007989067345576
+        ]
+      },
+      "case_id": 2,
+      "display_minutes": [
+        -120,
+        120
+      ]
+    },
+    {
+      "resolution_minutes": 1,
+      "data_points": 241,
+      "y_limits": {
+        "temperature": [
+          21.0048,
+          36.4552
+        ],
+        "dew": [
+          21.410800000000002,
+          26.5692
+        ],
+        "rain": [
+          0.0,
+          76.60799999999999
+        ],
+        "wind": [
+          -0.8172559715013118,
+          8.007989067345576
+        ]
+      },
+      "case_id": 2,
+      "display_minutes": [
+        -120,
+        120
+      ]
+    },
+    {
+      "resolution_minutes": 5,
+      "data_points": 49,
+      "y_limits": {
+        "temperature": [
+          18.8032,
+          27.036800000000003
+        ],
+        "dew": [
+          20.060399999999998,
+          22.6396
+        ],
+        "rain": [
+          0.0,
+          40.32
+        ],
+        "wind": [
+          -0.48635200000000056,
+          6.5067520000000005
+        ]
+      },
+      "case_id": 3,
+      "display_minutes": [
+        -120,
+        120
+      ]
+    },
+    {
+      "resolution_minutes": 1,
+      "data_points": 241,
+      "y_limits": {
+        "temperature": [
+          18.8032,
+          27.036800000000003
+        ],
+        "dew": [
+          20.060399999999998,
+          22.6396
+        ],
+        "rain": [
+          0.0,
+          40.32
+        ],
+        "wind": [
+          -0.48635200000000056,
+          6.5067520000000005
+        ]
+      },
+      "case_id": 3,
+      "display_minutes": [
+        -120,
+        120
+      ]
+    },
+    {
+      "resolution_minutes": 5,
+      "data_points": 49,
+      "y_limits": {
+        "temperature": [
+          24.106800000000003,
+          36.023199999999996
+        ],
+        "dew": [
+          22.474,
+          25.945999999999998
+        ],
+        "rain": [
+          0.0,
+          32.256
+        ],
+        "wind": [
+          -0.7978552935785899,
+          6.169449406733504
+        ]
+      },
+      "case_id": 4,
+      "display_minutes": [
+        -120,
+        120
+      ]
+    },
+    {
+      "resolution_minutes": 1,
+      "data_points": 241,
+      "y_limits": {
+        "temperature": [
+          24.106800000000003,
+          36.023199999999996
+        ],
+        "dew": [
+          22.474,
+          25.945999999999998
+        ],
+        "rain": [
+          0.0,
+          32.256
+        ],
+        "wind": [
+          -0.7978552935785899,
+          6.169449406733504
+        ]
+      },
+      "case_id": 4,
+      "display_minutes": [
+        -120,
+        120
+      ]
+    },
+    {
+      "resolution_minutes": 5,
+      "data_points": 49,
+      "y_limits": {
+        "temperature": [
+          20.704000000000004,
+          27.895999999999997
+        ],
+        "dew": [
+          22.2144,
+          25.165599999999998
+        ],
+        "rain": [
+          0.0,
+          20.16
+        ],
+        "wind": [
+          -1.851536,
+          16.528736
+        ]
+      },
+      "case_id": 5,
+      "display_minutes": [
+        -120,
+        120
+      ]
+    },
+    {
+      "resolution_minutes": 1,
+      "data_points": 241,
+      "y_limits": {
+        "temperature": [
+          20.704000000000004,
+          27.895999999999997
+        ],
+        "dew": [
+          22.2144,
+          25.165599999999998
+        ],
+        "rain": [
+          0.0,
+          20.16
+        ],
+        "wind": [
+          -1.851536,
+          16.528736
+        ]
+      },
+      "case_id": 5,
+      "display_minutes": [
+        -120,
+        120
+      ]
+    },
+    {
+      "resolution_minutes": 5,
+      "data_points": 49,
+      "y_limits": {
+        "temperature": [
+          17.004,
+          27.296
+        ],
+        "dew": [
+          18.1072,
+          22.3728
+        ],
+        "rain": [
+          0.0,
+          145.15200000000002
+        ],
+        "wind": [
+          -0.8351999999999999,
+          11.205200000000001
+        ]
+      },
+      "case_id": 6,
+      "display_minutes": [
+        -120,
+        120
+      ]
+    },
+    {
+      "resolution_minutes": 1,
+      "data_points": 241,
+      "y_limits": {
+        "temperature": [
+          17.004,
+          27.296
+        ],
+        "dew": [
+          18.1072,
+          22.3728
+        ],
+        "rain": [
+          0.0,
+          145.15200000000002
+        ],
+        "wind": [
+          -0.8351999999999999,
+          11.205200000000001
+        ]
+      },
+      "case_id": 6,
+      "display_minutes": [
+        -120,
+        120
+      ]
+    },
+    {
+      "resolution_minutes": 5,
+      "data_points": 49,
+      "y_limits": {
+        "temperature": [
+          19.1292,
+          32.2608
+        ],
+        "dew": [
+          20.9216,
+          25.9684
+        ],
+        "rain": [
+          0.0,
+          120.96
+        ],
+        "wind": [
+          -2.8031999999999995,
+          31.4332
+        ]
+      },
+      "case_id": 7,
+      "display_minutes": [
+        -120,
+        120
+      ]
+    },
+    {
+      "resolution_minutes": 1,
+      "data_points": 241,
+      "y_limits": {
+        "temperature": [
+          19.1292,
+          32.2608
+        ],
+        "dew": [
+          20.9216,
+          25.9684
+        ],
+        "rain": [
+          0.0,
+          120.96
+        ],
+        "wind": [
+          -2.8031999999999995,
+          31.4332
+        ]
+      },
+      "case_id": 7,
+      "display_minutes": [
+        -120,
+        120
+      ]
+    },
+    {
+      "resolution_minutes": 5,
+      "data_points": 49,
+      "y_limits": {
+        "temperature": [
+          22.0756,
+          34.9344
+        ],
+        "dew": [
+          23.0256,
+          27.514400000000002
+        ],
+        "rain": [
+          0.0,
+          8.064
+        ],
+        "wind": [
+          -0.5899213405954516,
+          6.642599178890883
+        ]
+      },
+      "case_id": 8,
+      "display_minutes": [
+        -120,
+        120
+      ]
+    },
+    {
+      "resolution_minutes": 1,
+      "data_points": 241,
+      "y_limits": {
+        "temperature": [
+          22.0756,
+          34.9344
+        ],
+        "dew": [
+          23.0256,
+          27.514400000000002
+        ],
+        "rain": [
+          0.0,
+          8.064
+        ],
+        "wind": [
+          -0.5899213405954516,
+          6.642599178890883
+        ]
+      },
+      "case_id": 8,
+      "display_minutes": [
+        -120,
+        120
+      ]
+    }
+  ],
+  "pdf_page_count_verified": 21,
+  "one_case_two_graphs_each_verified": true,
+  "original_pages_preserved_exact_text": true
+}
