@@ -1,0 +1,115 @@
+{
+  "status": "passed",
+  "cases": 8,
+  "plots": 16,
+  "display_minutes": [
+    -120,
+    120
+  ],
+  "reference": "original five-minute onset, UTC",
+  "pdf_pages": 29,
+  "insert_after_original_page": 4,
+  "original_detection_catalogs_unchanged": true,
+  "full_month_recomputations": [
+    {
+      "case_id": 1,
+      "resolution": 5,
+      "full_month_catalog_onsets_identical": true,
+      "independent_masks_identical": true
+    },
+    {
+      "case_id": 1,
+      "resolution": 1,
+      "full_month_catalog_onsets_identical": true,
+      "independent_masks_identical": true
+    },
+    {
+      "case_id": 2,
+      "resolution": 5,
+      "full_month_catalog_onsets_identical": true,
+      "independent_masks_identical": true
+    },
+    {
+      "case_id": 2,
+      "resolution": 1,
+      "full_month_catalog_onsets_identical": true,
+      "independent_masks_identical": true
+    },
+    {
+      "case_id": 3,
+      "resolution": 5,
+      "full_month_catalog_onsets_identical": true,
+      "independent_masks_identical": true
+    },
+    {
+      "case_id": 3,
+      "resolution": 1,
+      "full_month_catalog_onsets_identical": true,
+      "independent_masks_identical": true
+    },
+    {
+      "case_id": 4,
+      "resolution": 5,
+      "full_month_catalog_onsets_identical": true,
+      "independent_masks_identical": true
+    },
+    {
+      "case_id": 4,
+      "resolution": 1,
+      "full_month_catalog_onsets_identical": true,
+      "independent_masks_identical": true
+    },
+    {
+      "case_id": 5,
+      "resolution": 5,
+      "full_month_catalog_onsets_identical": true,
+      "independent_masks_identical": true
+    },
+    {
+      "case_id": 5,
+      "resolution": 1,
+      "full_month_catalog_onsets_identical": true,
+      "independent_masks_identical": true
+    },
+    {
+      "case_id": 6,
+      "resolution": 5,
+      "full_month_catalog_onsets_identical": true,
+      "independent_masks_identical": true
+    },
+    {
+      "case_id": 6,
+      "resolution": 1,
+      "full_month_catalog_onsets_identical": true,
+      "independent_masks_identical": true
+    },
+    {
+      "case_id": 7,
+      "resolution": 5,
+      "full_month_catalog_onsets_identical": true,
+      "independent_masks_identical": true
+    },
+    {
+      "case_id": 7,
+      "resolution": 1,
+      "full_month_catalog_onsets_identical": true,
+      "independent_masks_identical": true
+    },
+    {
+      "case_id": 8,
+      "resolution": 5,
+      "full_month_catalog_onsets_identical": true,
+      "independent_masks_identical": true
+    },
+    {
+      "case_id": 8,
+      "resolution": 1,
+      "full_month_catalog_onsets_identical": true,
+      "independent_masks_identical": true
+    }
+  ],
+  "pdf_page_count_verified": 29,
+  "original_report_pages_preserved_exact_text": true,
+  "case4_episode_start_shift_minutes": -23,
+  "plotted_data_rows": 2320
+}

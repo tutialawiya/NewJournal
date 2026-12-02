@@ -4,6 +4,7 @@ Eksperimen baru menggunakan **data 1 menit**, dengan hanya syarat monoton yang d
 
 ## Unduh berkas utama
 
+- [PDF English lengkap dengan perbandingan 8 event](Meeting_New_Monotonic_EN_8Events.pdf): 29 halaman; tabel setelah grafik overlap, penjelasan perbedaannya, dan 16 plot ±2 jam. [Gambar, data, dan kode pembuatnya](eight_unmatched_events).
 - [PDF English lengkap, revisi terbaru](Meeting_New_Monotonic_EN_Revised.pdf): contoh grafik ±1 jam; persentase event asli 5 menit yang ditemukan pada katalog baru 1 menit (189/197 = 95,9% dengan toleransi ±20 menit). Katalog deteksi tidak berubah. Kode pembuatnya: `revise_english_report.py`.
 - [ZIP semua hasil baru](BAMNET_New_Monotonic_All_Results.zip).
 - [Excel semua deteksi baru](detection_1min/BAMNET_semua_event.xlsx).
