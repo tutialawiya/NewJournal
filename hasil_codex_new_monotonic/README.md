@@ -4,6 +4,7 @@ Eksperimen baru menggunakan **data 1 menit**, dengan hanya syarat monoton yang d
 
 ## Unduh berkas utama
 
+- **[PDF English terbaru: sampai perbandingan 8 kasus saja](Meeting_New_Monotonic_EN_Comparison_Only.pdf)** — 14 halaman, berakhir pada kasus ke-8; tanpa composite dan pembahasan setelahnya.
 - **[PDF English terbaru: lanjut ke composite](Meeting_New_Monotonic_EN_Composite_Focus.pdf)** — 18 halaman; bagian thermal-only/baseline dan arah angin dilewati, composite mulai halaman 16. Delapan kasus tetap satu slide per kasus dengan dua grafik overlay.
 - **[PDF English terbaru: 1 slide = 1 kasus, 2 grafik overlay](Meeting_New_Monotonic_EN_Overlay_8Cases.pdf)** — 21 halaman; 5 menit di atas dan 1 menit baru di bawah, semua variabel ditumpuk seperti contoh, rentang ±2 jam. [Delapan gambar slide dan penjelasan](eight_unmatched_events/overlay_slides).
 - [PDF English lengkap dengan perbandingan 8 event](Meeting_New_Monotonic_EN_8Events.pdf): 29 halaman; tabel setelah grafik overlap, penjelasan perbedaannya, dan 16 plot ±2 jam. [Gambar, data, dan kode pembuatnya](eight_unmatched_events).
