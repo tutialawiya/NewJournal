@@ -4,6 +4,7 @@ This folder contains a separate experiment using **1-minute data**, changing **o
 
 ## Files
 
+- **[Latest English PDF: continue to the composite](Meeting_New_Monotonic_EN_Composite_Focus.pdf)** — 18 pages; the thermal-only/baseline and direction section is removed, with the composite starting on page 16. The eight paired overlay case slides are retained. Reproduce using `eight_unmatched_events/assemble_composite_focus.py`.
 - **[Latest English PDF: one case per slide, two overlay graphs](Meeting_New_Monotonic_EN_Overlay_8Cases.pdf)** — 21 pages; original 5-minute above new 1-minute, all meteorological variables overlaid with colored axes, ±2 hours. [Eight paired slide images and interpretation](eight_unmatched_events/overlay_slides).
 - [Full English PDF with eight-event comparisons](Meeting_New_Monotonic_EN_8Events.pdf): 29 pages, including the table after the overlap graph, explanations, and 16 plots spanning ±2 hours. [Plots, source data, and reproduction code](eight_unmatched_events).
 - [Revised full English meeting PDF](Meeting_New_Monotonic_EN_Revised.pdf): example shown over ±1 hour; overlap expressed as the percentage of original 5-minute events retained (189/197 = 95.9% at ±20 minutes). Detection catalogs are unchanged. Reproduce with `revise_english_report.py`.

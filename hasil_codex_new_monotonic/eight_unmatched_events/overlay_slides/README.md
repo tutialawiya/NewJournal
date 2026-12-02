@@ -1,5 +1,7 @@
 # Paired overlay slides — latest requested layout
 
+**Latest shortened meeting report:** [18-page English PDF](../../Meeting_New_Monotonic_EN_Composite_Focus.pdf). The thermal-only/baseline and direction section is removed; the composite begins on page 16. The eight paired case slides are unchanged. Reproduce with `../assemble_composite_focus.py`. The 21-page version below is preserved as the prior version.
+
 [Full English meeting PDF](../../Meeting_New_Monotonic_EN_Overlay_8Cases.pdf) — **21 pages**.
 
 - Page 5: table of the eight unmatched original 5-minute events, immediately after the overlap graph.
