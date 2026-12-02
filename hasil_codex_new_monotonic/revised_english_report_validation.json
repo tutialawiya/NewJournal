@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "presentation_only": true,
+  "temperature_plot_range_minutes": [
+    -60,
+    60
+  ],
+  "one_minute_points_in_context": 121,
+  "original_five_minute_points_in_context": 25,
+  "monotonic_centers_minutes": [
+    -5,
+    0,
+    5,
+    10,
+    15
+  ],
+  "monotonic_mean_source_support_minutes": [
+    -7,
+    17
+  ],
+  "overlap_denominator": "original five-minute catalog, same category",
+  "coldpool_original_count": 197,
+  "coldpool_new_count": 310,
+  "matched_at_20min": 189,
+  "percent_original_retained_at_20min": 95.93908629441624,
+  "pdf_pages": 11,
+  "detection_and_matching_not_recomputed": true
+}

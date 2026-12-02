@@ -4,6 +4,7 @@ Eksperimen baru menggunakan **data 1 menit**, dengan hanya syarat monoton yang d
 
 ## Unduh berkas utama
 
+- [PDF English lengkap, revisi terbaru](Meeting_New_Monotonic_EN_Revised.pdf): contoh grafik ±1 jam; persentase event asli 5 menit yang ditemukan pada katalog baru 1 menit (189/197 = 95,9% dengan toleransi ±20 menit). Katalog deteksi tidak berubah. Kode pembuatnya: `revise_english_report.py`.
 - [ZIP semua hasil baru](BAMNET_New_Monotonic_All_Results.zip).
 - [Excel semua deteksi baru](detection_1min/BAMNET_semua_event.xlsx).
 - [PDF meeting bahasa Indonesia](Meeting_New_Monotonic_ID.pdf).

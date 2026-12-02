@@ -4,6 +4,7 @@ This folder contains a separate experiment using **1-minute data**, changing **o
 
 ## Files
 
+- [Revised full English meeting PDF](Meeting_New_Monotonic_EN_Revised.pdf): example shown over ±1 hour; overlap expressed as the percentage of original 5-minute events retained (189/197 = 95.9% at ±20 minutes). Detection catalogs are unchanged. Reproduce with `revise_english_report.py`.
 - [ZIP containing all new results](BAMNET_New_Monotonic_All_Results.zip).
 - [Full detection workbook](detection_1min/BAMNET_semua_event.xlsx).
 - [English meeting PDF](Meeting_New_Monotonic_EN.pdf).
