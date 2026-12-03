@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "catalog_and_detector_hashes_preserved": true,
+  "counts_verified": true,
+  "synthetic_arccot_recovery_and_90to10_duration_verified": true,
+  "case4_actual_flags_and_three_bursts_verified": true,
+  "joint_first_and_alternative_consolidation_outputs_verified": true,
+  "matched_profile_arrays_verified": true,
+  "raw_wind_and_temperature_label_alignment_checked": true,
+  "workbook_row_counts_verified": true,
+  "pdf_checks": {
+    "EN": {
+      "pages": 26,
+      "native_text_within_page": true
+    },
+    "ID": {
+      "pages": 26,
+      "native_text_within_page": true
+    }
+  },
+  "pilot_profiles": 5,
+  "main_fits": 15,
+  "window_sensitivity_fits": 45,
+  "annual_detection_not_replaced": true
+}

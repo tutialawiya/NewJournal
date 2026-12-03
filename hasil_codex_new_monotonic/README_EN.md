@@ -4,6 +4,7 @@ This folder contains a separate experiment using **1-minute data**, changing **o
 
 ## Files
 
+- **[Post-meeting revision: English PDF, centered](meeting_revision_centered/Meeting_New_Monotonic_Centered_Revision_EN.pdf)**, **[Indonesian PDF](meeting_revision_centered/Meeting_New_Monotonic_Centered_Revision_ID.pdf)** — 26 pages; temperature spaghetti, five arccot pilot profiles, case-4 intermediate audit, and common-axis parameter comparisons. [Workbook, code, and methods](meeting_revision_centered).
 - **[Latest English PDF: ending with the eight case comparisons](Meeting_New_Monotonic_EN_Comparison_Only.pdf)** — 14 pages, ending at case 8, with no composite or subsequent discussion.
 - **[Latest English PDF: continue to the composite](Meeting_New_Monotonic_EN_Composite_Focus.pdf)** — 18 pages; the thermal-only/baseline and direction section is removed, with the composite starting on page 16. The eight paired overlay case slides are retained. Reproduce using `eight_unmatched_events/assemble_composite_focus.py`.
 - **[Latest English PDF: one case per slide, two overlay graphs](Meeting_New_Monotonic_EN_Overlay_8Cases.pdf)** — 21 pages; original 5-minute above new 1-minute, all meteorological variables overlaid with colored axes, ±2 hours. [Eight paired slide images and interpretation](eight_unmatched_events/overlay_slides).

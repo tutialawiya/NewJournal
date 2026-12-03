@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "pages_per_language": 26,
+  "languages": [
+    "EN",
+    "ID"
+  ],
+  "centered_retained": true,
+  "detection_versions_shown": [
+    "original_5min",
+    "new_1min_centered"
+  ],
+  "fit_profiles": 5,
+  "main_fit_rows": 15,
+  "window_sensitivity_rows": 45,
+  "annual_catalogs_unchanged": true
+}

@@ -1,0 +1,3 @@
+resolution,bins,scalar_mean_vs_stored_mae_ms,vector_mean_vs_stored_mae_ms,max_gust_minus_stored_mean_ms,raw_valid_count_min,raw_valid_count_max
+1,240,0.0025179025423728804,0.17252371321699905,3.09,59,60
+5,48,0.002360797762787441,0.23937723452357804,3.21,295,300

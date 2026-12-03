@@ -1,0 +1,57 @@
+{
+  "coldpools_5min": 197,
+  "coldpools_1min_centered": 310,
+  "matched_within20": 189,
+  "unmatched_original5": 8,
+  "unmatched_new1": 121,
+  "fit_pilot_profiles": 5,
+  "fit_main_rows": 15,
+  "fit_sensitivity_rows": 45,
+  "mean_alignment": "centered; centers t\u22125,t,t+5,t+10,t+15; complete source t\u22127..t+17",
+  "baseline_minutes": [
+    -90,
+    -60
+  ],
+  "baseline_minimum_coverage": 0.8,
+  "comparison_minutes": [
+    -60,
+    60
+  ],
+  "spaghetti_minutes": [
+    -120,
+    120
+  ],
+  "case4_early_anchor_wind_pass": true,
+  "case4_gap_chain_joins_min": [
+    19,
+    12
+  ],
+  "original_hashes": {
+    "hasil_codex_new_monotonic/catalogs/1min/all_events.csv": "e79cd997f7cb9b4e0b4e6de26d22501012c4edf035aac87de1431bcd23fe34e1",
+    "hasil_codex_new_monotonic/catalogs/5min/all_events.csv": "d53533ccdf59f0fae3d4f618ad81cd34e38a4889f7eb9ead0ffb79bff53da747",
+    "hasil_codex_new_monotonic/coldpool_flexible.py": "2021ae04afeaa107ca7f099a32dc44c0329922ea34066b7feb7210a9f0194b0b",
+    "hasil_codex_new_monotonic/reference_old_detector.py": "9dab7d93966e475793113f2bd4dd74805d55d5805ce0733b90a0197536ac380b"
+  },
+  "main_fit_bound_count": 0,
+  "wind_aggregation": [
+    {
+      "resolution": 1,
+      "bins": 240,
+      "scalar_mean_vs_stored_mae_ms": 0.0025179025423728804,
+      "vector_mean_vs_stored_mae_ms": 0.17252371321699905,
+      "max_gust_minus_stored_mean_ms": 3.09,
+      "raw_valid_count_min": 59,
+      "raw_valid_count_max": 60
+    },
+    {
+      "resolution": 5,
+      "bins": 48,
+      "scalar_mean_vs_stored_mae_ms": 0.002360797762787441,
+      "vector_mean_vs_stored_mae_ms": 0.23937723452357804,
+      "max_gust_minus_stored_mean_ms": 3.21,
+      "raw_valid_count_min": 295,
+      "raw_valid_count_max": 300
+    }
+  ],
+  "main_fit_transition_bracketed_count": 12
+}
